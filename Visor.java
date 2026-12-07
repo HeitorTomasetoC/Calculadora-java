@@ -12,4 +12,17 @@ public class Visor extends JTextField {
     public void adicionar(String texto) {
         setText(getText() + texto);
     }
+        
+    public void limpar() {
+        setText("");
+    }
+
+    public double getNumero() {
+        return Double.parseDouble(getText());
+    }
+
+    public void mostrar(double numero) {
+        setText(String.valueOf(numero));
+    }
+    
 }
