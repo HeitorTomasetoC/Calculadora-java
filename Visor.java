@@ -1,0 +1,15 @@
+import javax.swing.*;
+import java.awt.*;
+
+public class Visor extends JTextField {
+
+    public Visor() {
+        setEditable(false);       
+        setHorizontalAlignment(JTextField.RIGHT);
+        setFont(new Font("Arial", Font.BOLD, 32));
+    }
+
+    public void adicionar(String texto) {
+        setText(getText() + texto);
+    }
+}
