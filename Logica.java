@@ -1,42 +1,42 @@
 public class Logica {
-    private double PrimeiroNumero;
-    private String operaçao = "";
+    private double primeiroNumero;
+    private String operacao = "";
 
-    public void definirOperaçao(double numero, String operaçao) {
-        this.PrimeiroNumero = numero;
-        this.operaçao = operaçao;
+    public void definirOperacao(double numero, String operacao) {
+        this.primeiroNumero = numero;
+        this.operacao = operacao;
     }
 
     public double calcular(double segundoNumero) {
         double resultado;
 
-        switch (operaçao) {
+        switch (operacao) {
             case "+":
-                resultado = PrimeiroNumero + segundoNumero;
+                resultado = primeiroNumero + segundoNumero;
                 break;
             case "-":
-                resultado = PrimeiroNumero - segundoNumero;
+                resultado = primeiroNumero - segundoNumero;
                 break;
             case "*":
-                resultado = PrimeiroNumero * segundoNumero;
+                resultado = primeiroNumero * segundoNumero;
                 break;
             case "/":
                 if (segundoNumero != 0) {
-                    resultado = PrimeiroNumero / segundoNumero;
+                    resultado = primeiroNumero / segundoNumero;
                 } else {
                     resultado = 0; // Evita divisão por zero
                 }
                 break;
             default:
-                resultado = 0;
+                resultado = segundoNumero;
                 break;
         }
 
         return resultado;
     }
     public void limpar() {
-        PrimeiroNumero = 0;
-        operaçao = "";
+        primeiroNumero = 0;
+        operacao = "";
     }
 }
 
