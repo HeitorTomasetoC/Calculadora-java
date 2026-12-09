@@ -11,7 +11,8 @@ public class Janela extends JFrame {
         setLocationRelativeTo(null);
 
         Visor visor = new Visor();
-        PainelBotoes painel = new PainelBotoes(visor);
+        Controlador controlador = new Controlador(visor);
+        PainelBotoes painel = new PainelBotoes(controlador);
 
         add(visor, BorderLayout.NORTH);
         add(painel, BorderLayout.CENTER);

@@ -3,7 +3,7 @@ import java.awt.*;
 
 public class PainelBotoes extends JPanel {
 
-    public PainelBotoes(Visor visor) {
+    public PainelBotoes(Controlador controlador) {
         setLayout(new GridLayout(4, 4));
 
         String[] textos = {
@@ -18,7 +18,7 @@ public class PainelBotoes extends JPanel {
             botao.setFont(new Font("Arial", Font.BOLD, 24));
 
             botao.addActionListener(e -> {
-                visor.adicionar(texto);
+                controlador.botaoClicado(texto);
             });
 
             add(botao);
