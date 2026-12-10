@@ -22,11 +22,15 @@ public class Visor extends JTextField {
     }
 
     public void mostrar(double numero) {
-        if (numero == (int) numero) {
-            setText(String.valueOf((int) numero));
+        if (numero == (long) numero) {
+            setText(String.valueOf((long) numero));
         } else {
             setText(String.valueOf(numero));
         }
+    }
+
+    public boolean estaVazio() {
+        return getText().isEmpty();
     }
 
 }

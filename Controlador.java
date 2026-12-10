@@ -12,15 +12,22 @@ public class Controlador {
             logica.limpar();
 
         } else if (texto.equals("+") || texto.equals("-") || texto.equals("*") || texto.equals("/")) {
+            if (visor.estaVazio()) {
+                return;
+            }
             double numero = visor.getNumero();
             logica.definirOperacao(numero, texto);
             visor.limpar();
+        }
 
-        } else if (texto.equals("=")) {
+        else if (texto.equals("=")) {
+            if (visor.estaVazio()) {
+                return;
+            }
             double segundoNumero = visor.getNumero();
             double resultado = logica.calcular(segundoNumero);
             visor.mostrar(resultado);
-            
+        
         } else {
             visor.adicionar(texto);
         }
