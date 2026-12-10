@@ -4,15 +4,15 @@ import java.awt.*;
 public class Visor extends JTextField {
 
     public Visor() {
-        setEditable(false);       
+        setEditable(false);
         setHorizontalAlignment(JTextField.RIGHT);
-        setFont(new Font("Arial", Font.BOLD, 32));
+        setFont(new Font("Arial", Font.BOLD, 40));
     }
 
     public void adicionar(String texto) {
         setText(getText() + texto);
     }
-        
+
     public void limpar() {
         setText("");
     }
@@ -22,7 +22,11 @@ public class Visor extends JTextField {
     }
 
     public void mostrar(double numero) {
-        setText(String.valueOf(numero));
+        if (numero == (int) numero) {
+            setText(String.valueOf((int) numero));
+        } else {
+            setText(String.valueOf(numero));
+        }
     }
-    
+
 }
