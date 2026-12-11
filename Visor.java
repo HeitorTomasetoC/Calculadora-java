@@ -6,7 +6,9 @@ public class Visor extends JTextField {
     public Visor() {
         setEditable(false);
         setHorizontalAlignment(JTextField.RIGHT);
-        setFont(new Font("Arial", Font.BOLD, 40));
+        setFont(new Font(Font.MONOSPACED, Font.BOLD, 40));
+        setBackground(Color.black);
+        setForeground(new Color(255, 176, 0));
     }
 
     public void adicionar(String texto) {

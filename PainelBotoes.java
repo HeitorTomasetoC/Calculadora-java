@@ -4,7 +4,8 @@ import java.awt.*;
 public class PainelBotoes extends JPanel {
 
     public PainelBotoes(Controlador controlador) {
-        setLayout(new GridLayout(4, 4));
+        setLayout(new GridLayout(4, 4, 6, 6));
+        setBackground(Color.black);
 
         String[] textos = {
             "7", "8", "9", "/",
@@ -15,7 +16,9 @@ public class PainelBotoes extends JPanel {
 
         for (String texto : textos) {
             JButton botao = new JButton(texto);
-            botao.setFont(new Font("Arial", Font.BOLD, 24));
+            botao.setFont(new Font(Font.MONOSPACED, Font.BOLD, 24));
+            botao.setBackground(new Color(40, 40, 40));
+            botao.setForeground(new Color(255, 176, 0));
 
             botao.addActionListener(e -> {
                 controlador.botaoClicado(texto);

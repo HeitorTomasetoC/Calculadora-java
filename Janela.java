@@ -9,6 +9,7 @@ public class Janela extends JFrame {
         setSize(300, 400);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
+        setIconImage(new ImageIcon("IconeRetro.png").getImage());
 
         Visor visor = new Visor();
         Controlador controlador = new Controlador(visor);
