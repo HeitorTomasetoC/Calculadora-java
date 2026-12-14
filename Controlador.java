@@ -21,9 +21,8 @@ public class Controlador {
             }
             logica.definirOperacao(numero, texto);
             visor.limpar();
-        }
 
-        else if (texto.equals("=")) {
+        } else if (texto.equals("=")) {
             if (visor.estaVazio()) {
                 return;
             }
@@ -31,6 +30,9 @@ public class Controlador {
             double resultado = logica.calcular(segundoNumero);
             visor.mostrar(resultado);
             logica.limpar();
+        
+        } else if (texto.equals("←")) {
+            visor.apagarUltimo();
         
         } else {
             visor.adicionar(texto);

@@ -35,4 +35,11 @@ public class Visor extends JTextField {
         return getText().isEmpty();
     }
 
+    public void apagarUltimo() {
+    if (estaVazio()) {
+        return;
+    }
+    String texto = getText();
+    setText(texto.substring(0, texto.length() - 1));
+    }
 }
