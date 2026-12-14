@@ -24,6 +24,10 @@ public class Visor extends JTextField {
     }
 
     public void mostrar(double numero) {
+        if (Double.isNaN(numero)) {
+            setText("Erro");
+            return;
+        }
         if (numero == (long) numero) {
             setText(String.valueOf((long) numero));
         } else {
@@ -41,5 +45,13 @@ public class Visor extends JTextField {
     }
     String texto = getText();
     setText(texto.substring(0, texto.length() - 1));
+    }
+
+    public boolean temPonto() {
+        return getText().contains(".");
+    }
+
+    public boolean temErro() {
+        return getText().equals("Erro");
     }
 }

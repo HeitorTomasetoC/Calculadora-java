@@ -24,7 +24,7 @@ public class Logica {
                 if (segundoNumero != 0) {
                     resultado = primeiroNumero / segundoNumero;
                 } else {
-                    resultado = 0; // Evita divisão por zero
+                    resultado = Double.NaN;
                 }
                 break;
             default:
