@@ -16,6 +16,9 @@ public class Controlador {
                 return;
             }
             double numero = visor.getNumero();
+            if (logica.temOperacao()) {
+                numero = logica.calcular(numero);
+            }
             logica.definirOperacao(numero, texto);
             visor.limpar();
         }
@@ -27,6 +30,7 @@ public class Controlador {
             double segundoNumero = visor.getNumero();
             double resultado = logica.calcular(segundoNumero);
             visor.mostrar(resultado);
+            logica.limpar();
         
         } else {
             visor.adicionar(texto);

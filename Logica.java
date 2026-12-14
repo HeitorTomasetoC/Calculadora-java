@@ -38,5 +38,12 @@ public class Logica {
         primeiroNumero = 0;
         operacao = "";
     }
+    
+    public boolean temOperacao() {
+        if (operacao.isEmpty()) {
+            return false;
+        } else {
+            return true;
+        }
+    }
 }
-
