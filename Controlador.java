@@ -24,7 +24,7 @@ public class Controlador {
             visor.limpar();
 
         } else if (texto.equals("=")) {
-            if (visor.estaVazio()) {
+            if (visor.estaVazio() || visor.temErro()) {
                 return;
             }
             double segundoNumero = visor.getNumero();
